@@ -435,7 +435,6 @@ const Scale kOutScale   = { 5, { "-20", "-10", "0", "+10", "+20" } };
         [rgb (0, 0, 0) set];
         NSFrameRectWithWidth (bz, 1.0);
     }
-    [self drawScrewAt: NSMakePoint (1109, 206) radius: 6.0];
 
     // ---- The sidechain unit
     {
@@ -667,8 +666,8 @@ const Scale kOutScale   = { 5, { "-20", "-10", "0", "+10", "+20" } };
     NSGradient* face = [[[NSGradient alloc] initWithColorsAndLocations: rgb (250, 246, 232), 0.0, rgb (232, 226, 206), 0.7, rgb (206, 198, 174), 1.0, nil] autorelease];
     [face drawInBezierPath: [NSBezierPath bezierPathWithRect: r] relativeCenterPosition: NSMakePoint (0.0, 0.6)];
 
-    const NSPoint pivot = NSMakePoint (NSMidX (r), NSMaxY (r) + 36.0);
-    const CGFloat arcR = 128.0;
+    const NSPoint pivot = NSMakePoint (NSMidX (r), NSMaxY (r) + 22.0);
+    const CGFloat arcR = 100.0;
     NSColor* blk = rgb (24, 22, 20);
     NSColor* red = rgb (200, 30, 24);
     {
@@ -708,9 +707,9 @@ const Scale kOutScale   = { 5, { "-20", "-10", "0", "+10", "+20" } };
         const NSPoint p = polar (pivot.x, pivot.y, arcR + 17.0, a);
         drawText (s, boldFont (10.0), db > 0 ? red : blk, p.x, p.y);
     }
-    drawText ("DECIBELS", boldFont (9.5), blk, NSMidX (r), NSMinY (r) + 62.0, 1.0);
+    drawText ("DECIBELS", boldFont (9.5), blk, NSMidX (r), NSMinY (r) + 84.0, 1.0);
     const int m = stepIndex (shown[kMeterSel], kMeterCount);
-    drawText (m == kMeterGain ? "GAIN CHANGE" : (m == kMeterIn ? "INPUT" : "OUTPUT"), plainFont (8.5), blk, NSMidX (r), NSMinY (r) + 76.0, 0.6);
+    drawText (m == kMeterGain ? "GAIN CHANGE" : (m == kMeterIn ? "INPUT" : "OUTPUT"), plainFont (8.5), blk, NSMidX (r), NSMinY (r) + 98.0, 0.6);
 
     // needle
     [NSGraphicsContext saveGraphicsState];
