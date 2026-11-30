@@ -1,9 +1,0 @@
-Tests/limiter_test
-Tests/renders/
-*.o
-.DS_Store
-build/
-Tests/vst_host_test
-Tests/*.so
-Tests/preset_test
-Tests/TB1176.so
